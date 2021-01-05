@@ -6,7 +6,7 @@
   "types": "dist/index.d.ts",
   "scripts": {
     "test": "jest",
-    "build": "tsc -p tsconfig.json",
+    "build": "node init && tsc -p tsconfig.json",
     "lint": "eslint index.ts __test__ --fix"
   },
   "author": "harpreetkhalsagtbit@gmail.com",
